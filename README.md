@@ -12,8 +12,9 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-## Контакты
+## Ссылки
 
 [![Telegram](https://readmecodegen.vercel.app/api/social-icon?name=telegram&bg=%2326A5E4&color=%23ffffff&shape=circle&size=40)](https://t.me/purelilyth)
 [![Discord](https://readmecodegen.vercel.app/api/social-icon?name=discord&bg=%235865F2&color=%23ffffff&shape=circle&size=40)](https://discord.com/users/727949391746433139)
 [![Email](https://readmecodegen.vercel.app/api/social-icon?name=gmail&bg=%23EA4335&color=%23ffffff&shape=circle&size=40)](mailto:igbadakhyan368@gmail.com)
+[![Kaggle](https://readmecodegen.vercel.app/api/social-icon?name=kaggle&bg=%2320BEFF&color=%23ffffff&shape=circle&size=40)](https://www.kaggle.com/purelilyth)
