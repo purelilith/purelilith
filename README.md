@@ -6,8 +6,6 @@
 <a href="mailto:igabadakhyan360@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1C1C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.kaggle.com/purelilyth"><img src="https://img.shields.io/badge/KAGGLE-1C1C1C?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 
-## Стек
-
 <table>
   <tr>
     <td align="center" width="140"><img src="https://cdn.simpleicons.org/kotlin/BDBDBD" width="48" height="48" alt="Kotlin" /><br><sub><b>Kotlin</b></sub></td>
