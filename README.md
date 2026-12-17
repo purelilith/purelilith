@@ -1,41 +1,21 @@
-<div align="center">
+<img width="500" height="227" alt="цветы" src="https://github.com/user-attachments/assets/4ed7be9c-d863-4d33-8161-5f93c9b7104c" />
 
-  <img width="500" height="227" alt="цветы" src="https://github.com" />
 
-  <br/>
-
-  <a href="https://t.me/purelilyth">
-    <img src="https://shields.io" alt="Telegram" />
-  </a>
-  <a href="https://discord.com/users/727949391746433139">
-    <img src="https://shields.io" alt="Discord" />
-  </a>
-  <a href="mailto:igabadakhyan360@gmail.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
-  <a href="https://www.kaggle.com/purelilyth">
-    <img src="https://shields.io" alt="Kaggle" />
-  </a>
-
-</div>
+<a href="https://t.me/purelilyth"><img src="https://img.shields.io/badge/TELEGRAM-1C1C1C?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://discord.com/users/727949391746433139"><img src="https://img.shields.io/badge/DISCORD-1C1C1C?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="mailto:igabadakhyan360@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1C1C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.kaggle.com/purelilyth"><img src="https://img.shields.io/badge/KAGGLE-1C1C1C?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 
 ## Стек
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+<img src="https://cdn.simpleicons.org/kotlin/BDBDBD" width="48" height="48" alt="Kotlin" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/jetpackcompose/BDBDBD" width="48" height="48" alt="Jetpack Compose" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/openjdk/BDBDBD" width="48" height="48" alt="Java" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/android/BDBDBD" width="48" height="48" alt="Android" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+<img src="https://cdn.simpleicons.org/python/BDBDBD" width="48" height="48" alt="Python" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/fastapi/BDBDBD" width="48" height="48" alt="FastAPI" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/flask/BDBDBD" width="48" height="48" alt="Flask" />
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-## Ссылки
-
-[![Telegram](https://readmecodegen.vercel.app/api/social-icon?name=telegram&bg=%2326A5E4&color=%23ffffff&shape=circle&size=40)](https://t.me/purelilyth)
-[![Discord](https://readmecodegen.vercel.app/api/social-icon?name=discord&bg=%235865F2&color=%23ffffff&shape=circle&size=40)](https://discord.com/users/727949391746433139)
-[![Email](https://readmecodegen.vercel.app/api/social-icon?name=gmail&bg=%23EA4335&color=%23ffffff&shape=circle&size=40)](mailto:igbadakhyan368@gmail.com)
-[![Kaggle](https://readmecodegen.vercel.app/api/social-icon?name=kaggle&bg=%2320BEFF&color=%23ffffff&shape=circle&size=40)](https://www.kaggle.com/purelilyth)
+<img src="https://cdn.simpleicons.org/pytorch/BDBDBD" width="48" height="48" alt="PyTorch" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/scikitlearn/BDBDBD" width="48" height="48" alt="scikit-learn" />
