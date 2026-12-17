@@ -8,14 +8,23 @@
 
 ## Стек
 
-<img src="https://cdn.simpleicons.org/kotlin/BDBDBD" width="48" height="48" alt="Kotlin" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/jetpackcompose/BDBDBD" width="48" height="48" alt="Jetpack Compose" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/openjdk/BDBDBD" width="48" height="48" alt="Java" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/android/BDBDBD" width="48" height="48" alt="Android" />
-
-<img src="https://cdn.simpleicons.org/python/BDBDBD" width="48" height="48" alt="Python" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/fastapi/BDBDBD" width="48" height="48" alt="FastAPI" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/flask/BDBDBD" width="48" height="48" alt="Flask" />
-
-<img src="https://cdn.simpleicons.org/pytorch/BDBDBD" width="48" height="48" alt="PyTorch" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/scikitlearn/BDBDBD" width="48" height="48" alt="scikit-learn" />
+<table>
+  <tr>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/kotlin/BDBDBD" width="48" height="48" alt="Kotlin" /><br><sub><b>Kotlin</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/jetpackcompose/BDBDBD" width="48" height="48" alt="Jetpack Compose" /><br><sub><b>Jetpack Compose</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/openjdk/BDBDBD" width="48" height="48" alt="Java" /><br><sub><b>Java</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/android/BDBDBD" width="48" height="48" alt="Android" /><br><sub><b>Android</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/python/BDBDBD" width="48" height="48" alt="Python" /><br><sub><b>Python</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/fastapi/BDBDBD" width="48" height="48" alt="FastAPI" /><br><sub><b>FastAPI</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/flask/BDBDBD" width="48" height="48" alt="Flask" /><br><sub><b>Flask</b></sub></td>
+    <td align="center" width="140"></td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/pytorch/BDBDBD" width="48" height="48" alt="PyTorch" /><br><sub><b>PyTorch</b></sub></td>
+    <td align="center" width="140"><img src="https://cdn.simpleicons.org/scikitlearn/BDBDBD" width="48" height="48" alt="scikit-learn" /><br><sub><b>scikit-learn</b></sub></td>
+    <td align="center" width="140"></td>
+    <td align="center" width="140"></td>
+  </tr>
+</table>
