@@ -1,3 +1,8 @@
+
+<img width="500" height="227" alt="цветы" src="https://github.com/user-attachments/assets/66468664-4974-4c18-a582-ae417dea6ee2" />
+
+
+
 ## Стек
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
