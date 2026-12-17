@@ -1,7 +1,23 @@
+<div align="center">
 
-<img width="500" height="227" alt="цветы" src="https://github.com/user-attachments/assets/66468664-4974-4c18-a582-ae417dea6ee2" />
+  <img width="500" height="227" alt="цветы" src="https://github.com" />
 
+  <br/>
 
+  <a href="https://t.me/purelilyth">
+    <img src="https://shields.io" alt="Telegram" />
+  </a>
+  <a href="https://discord.com/users/727949391746433139">
+    <img src="https://shields.io" alt="Discord" />
+  </a>
+  <a href="mailto:igabadakhyan360@gmail.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+  <a href="https://www.kaggle.com/purelilyth">
+    <img src="https://shields.io" alt="Kaggle" />
+  </a>
+
+</div>
 
 ## Стек
 
